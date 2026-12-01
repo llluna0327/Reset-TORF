@@ -2,16 +2,26 @@
 # before implementing automation; consumers must reject empty selectors.
 x:
   login:
-    username_input: ""
-    password_input: ""
-    submit_button: ""
-    authenticated_marker: ""
+    username_input: 'input[autocomplete="username"]'
+    password_input: 'input[name="password"]'
+    submit_button: '[data-testid="LoginForm_Login_Button"]'
+    authenticated_marker: '[data-testid="SideNav_AccountSwitcher_Button"]'
+    wall: '[data-testid="LoginForm"], [role="dialog"]:has(input[autocomplete="username"]), [role="dialog"]:has(a[href="/login"]), [data-testid="BottomBar"] a[href="/login"]'
   timeline:
-    post: ""
-    post_text: ""
-    timestamp: ""
-    permalink: ""
-    media: ""
+    post: 'article[data-testid="tweet"]'
+    post_text: '[data-testid="tweetText"]'
+    timestamp: 'time[datetime]'
+    permalink: 'a[href*="/status/"]:has(time[datetime])'
+    media: '[data-testid="tweetPhoto"] img'
+    social_context: '[data-testid="socialContext"]'
+    author: '[data-testid="User-Name"]'
+    profile_name: '[data-testid="UserName"]'
+    reply_context: '[data-testid="replyingTo"], div[dir="ltr"]:text-matches("^(Replying to|回复|回覆)"):not([data-testid="tweetText"], [data-testid="tweetText"] *)'
+    empty: '[data-testid="emptyState"]'
+  status:
+    challenge: 'iframe[src*="arkoselabs"], iframe[src*="recaptcha"], iframe[title*="challenge" i], [data-testid="ocfEnterTextTextInput"], :text-is("Verify your identity"):not(article *), :text-is("Are you a robot?"):not(article *), :text-is("Are you a robot"):not(article *), :text-is("Authenticate your account"):not(article *)'
+    rate_limit: '[role="alert"]:text-matches("rate limit|temporarily (blocked|limited)|try again later|请求过于频繁", "i"), [data-testid="error-detail"]:text-matches("rate limit|temporarily (blocked|limited)|try again later", "i"), :text-is("Rate limit exceeded"):not(article *)'
+    error: '[data-testid="error-detail"], [role="alert"]:text-matches("something went wrong|出错了", "i"), :text-is("Something went wrong. Try reloading."):not(article *)'
 xhs:
   login:
     qr_code: ""
