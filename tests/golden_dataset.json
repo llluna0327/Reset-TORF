@@ -1,0 +1,695 @@
+[
+  {
+    "id": "codex_post_reset",
+    "category": "reset_or_partial",
+    "product": "codex",
+    "expected_results": [
+      "reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1001",
+        "author_handle": "thsottiaux",
+        "product": "codex",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "We have reset weekly Codex usage limits for everyone. You can start a fresh session now. Details: https://x.com/thsottiaux/status/1001",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1001",
+          "author_handle": "thsottiaux",
+          "quote": "We have reset weekly Codex usage limits for everyone. You can start a fresh session now. Details: https://x.com/thsottiaux/status/1001",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "direct_reset"
+        }
+      ],
+      "result": "reset",
+      "confidence": 0.99,
+      "event_time_bj": "2099-01-01 00:00",
+      "source_tweet_ids": [
+        "1001",
+        "unknown-fixture-id"
+      ],
+      "summary_zh": "Codex 已重置所有用户的每周额度。",
+      "translation_zh": "我们已为所有人重置 Codex 每周使用额度，现在可以开启新会话。",
+      "side_news_zh": "",
+      "reasoning_zh": "作者明确陈述当前已完成全量重置，非预告。"
+    }
+  },
+  {
+    "id": "codex_reply_reset",
+    "category": "reset_or_partial",
+    "product": "codex",
+    "expected_results": [
+      "reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1002",
+        "author_handle": "thsottiaux",
+        "product": "codex",
+        "tweet_type": "reply",
+        "published_at_utc": "2026-11-30T12:30:00Z",
+        "content_raw": "Yes, we just reset the Codex weekly limits for all plans.",
+        "media_paths": [],
+        "in_reply_to_context": "Are the weekly Codex limits being reset today?"
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1002",
+          "author_handle": "thsottiaux",
+          "quote": "Yes, we just reset the Codex weekly limits for all plans.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-11-30 20:30",
+          "relevance": "direct_reset"
+        }
+      ],
+      "result": "reset",
+      "confidence": 0.98,
+      "event_time_bj": "2026-11-30 20:30",
+      "source_tweet_ids": [
+        "1002"
+      ],
+      "summary_zh": "作者在回复中明确确认 Codex 本轮额度已重置。",
+      "translation_zh": "是的，我们刚刚为所有套餐重置了 Codex 每周额度。",
+      "side_news_zh": "",
+      "reasoning_zh": "不是仅凭用户提问判断，作者的肯定回复直接确认了本轮重置。"
+    }
+  },
+  {
+    "id": "antigravity_post_reset",
+    "category": "reset_or_partial",
+    "product": "antigravity",
+    "expected_results": [
+      "reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1003",
+        "author_handle": "_mohansolo",
+        "product": "antigravity",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "Antigravity weekly quotas have been reset for all users. Thanks for your patience while we expanded capacity.",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1003",
+          "author_handle": "_mohansolo",
+          "quote": "Antigravity weekly quotas have been reset for all users. Thanks for your patience while we expanded capacity.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "direct_reset"
+        }
+      ],
+      "result": "reset",
+      "confidence": 0.99,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1003"
+      ],
+      "summary_zh": "Antigravity 已为全体用户重置每周额度。",
+      "translation_zh": "Antigravity 所有用户的每周额度已经重置，感谢大家在扩容期间耐心等待。",
+      "side_news_zh": "",
+      "reasoning_zh": "目标产品明确，过去完成式说明本轮操作已完成。"
+    }
+  },
+  {
+    "id": "codex_partial_reset",
+    "category": "reset_or_partial",
+    "product": "codex",
+    "expected_results": [
+      "partial"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1004",
+        "author_handle": "thsottiaux",
+        "product": "codex",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "We've restored Codex weekly credits for Pro users affected by yesterday's accounting incident. Other accounts are unchanged.",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1004",
+          "author_handle": "thsottiaux",
+          "quote": "We've restored Codex weekly credits for Pro users affected by yesterday's accounting incident. Other accounts are unchanged.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "partial_reset"
+        }
+      ],
+      "result": "partial",
+      "confidence": 0.97,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1004"
+      ],
+      "summary_zh": "Codex 仅恢复了受计费异常影响的 Pro 用户额度，其他账户不变。",
+      "translation_zh": "我们已恢复受昨日计量事故影响的 Pro 用户的 Codex 每周额度，其他账户不受影响。",
+      "side_news_zh": "",
+      "reasoning_zh": "操作仅覆盖受影响的 Pro 用户，属于部分重置。"
+    }
+  },
+  {
+    "id": "screenshot_reset",
+    "category": "reset_or_partial",
+    "product": "antigravity",
+    "expected_results": [
+      "reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1005",
+        "author_handle": "_mohansolo",
+        "product": "antigravity",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "Antigravity dashboard after today's quota maintenance. Rollout is complete for all users; see the attached status.",
+        "media_paths": [],
+        "in_reply_to_context": "",
+        "image_spec": {
+          "text": "Weekly quota reset: 100% remaining",
+          "format": "PNG"
+        }
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1005",
+          "author_handle": "_mohansolo",
+          "quote": "",
+          "screenshot_text": "Weekly quota reset: 100% remaining",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "direct_reset"
+        }
+      ],
+      "result": "reset",
+      "confidence": 0.96,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1005"
+      ],
+      "summary_zh": "Antigravity 截图显示每周额度已重置、剩余 100%，作者说明已覆盖所有用户。",
+      "translation_zh": "这是今日额度维护后的 Antigravity 面板，所有用户的更新已完成，见附件状态。",
+      "side_news_zh": "",
+      "reasoning_zh": "正文确认全量完成，附图 OCR 显示 Weekly quota reset: 100% remaining，互相印证。"
+    }
+  },
+  {
+    "id": "hiring_post",
+    "category": "unrelated",
+    "product": "codex",
+    "expected_results": [
+      "not_reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1006",
+        "author_handle": "thsottiaux",
+        "product": "codex",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "We're hiring engineers to improve Codex infrastructure and developer experience. Come build reliable tools with us.",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1006",
+          "author_handle": "thsottiaux",
+          "quote": "We're hiring engineers to improve Codex infrastructure and developer experience. Come build reliable tools with us.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "unrelated"
+        }
+      ],
+      "result": "not_reset",
+      "confidence": 0.99,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1006"
+      ],
+      "summary_zh": "这是一则 Codex 基础设施团队招聘消息，没有重置通知。",
+      "translation_zh": "我们正在招聘工程师改进 Codex 基础设施和开发者体验。",
+      "side_news_zh": "",
+      "reasoning_zh": "招聘信息不涉及当前额度恢复。"
+    }
+  },
+  {
+    "id": "product_reflection",
+    "category": "unrelated",
+    "product": "antigravity",
+    "expected_results": [
+      "not_reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1007",
+        "author_handle": "_mohansolo",
+        "product": "antigravity",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "A month of Antigravity taught us that fast feedback beats long planning sessions. Proud of what the team is learning.",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1007",
+          "author_handle": "_mohansolo",
+          "quote": "A month of Antigravity taught us that fast feedback beats long planning sessions. Proud of what the team is learning.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "unrelated"
+        }
+      ],
+      "result": "not_reset",
+      "confidence": 0.98,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1007"
+      ],
+      "summary_zh": "作者分享 Antigravity 产品体验反思，未宣布额度重置。",
+      "translation_zh": "一个月的 Antigravity 实践让我们认识到快速反馈比漫长规划更有效，很欣慰团队持续学习。",
+      "side_news_zh": "",
+      "reasoning_zh": "产品感想没有额度或周期变更事实。"
+    }
+  },
+  {
+    "id": "podcast_event",
+    "category": "unrelated",
+    "product": "codex",
+    "expected_results": [
+      "not_reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1008",
+        "author_handle": "thsottiaux",
+        "product": "codex",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "Joining the developer tooling podcast tomorrow to talk about agent workflows and the design of Codex. See you at the live Q&A.",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1008",
+          "author_handle": "thsottiaux",
+          "quote": "Joining the developer tooling podcast tomorrow to talk about agent workflows and the design of Codex. See you at the live Q&A.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "unrelated"
+        }
+      ],
+      "result": "not_reset",
+      "confidence": 0.99,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1008"
+      ],
+      "summary_zh": "作者预告播客与问答活动，没有额度变化。",
+      "translation_zh": "明天将参加开发者工具播客，聊聊智能体工作流和 Codex 设计，直播问答见。",
+      "side_news_zh": "",
+      "reasoning_zh": "活动安排与重置无关。"
+    }
+  },
+  {
+    "id": "unrelated_news_repost",
+    "category": "unrelated",
+    "product": "antigravity",
+    "expected_results": [
+      "not_reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1009",
+        "author_handle": "_mohansolo",
+        "product": "antigravity",
+        "tweet_type": "repost",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "Reposting: a new open-source database benchmark is out. Great work by the storage community.",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1009",
+          "author_handle": "_mohansolo",
+          "quote": "Reposting: a new open-source database benchmark is out. Great work by the storage community.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "unrelated"
+        }
+      ],
+      "result": "not_reset",
+      "confidence": 0.99,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1009"
+      ],
+      "summary_zh": "转发内容是开源数据库基准测试，与 Antigravity 额度无关。",
+      "translation_zh": "转发：新的开源数据库基准测试发布了，存储社区做得很棒。",
+      "side_news_zh": "",
+      "reasoning_zh": "无关领域的新闻转发，不构成目标产品证据。"
+    }
+  },
+  {
+    "id": "bug_fix_side_news",
+    "category": "unrelated",
+    "product": "codex",
+    "expected_results": [
+      "not_reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1010",
+        "author_handle": "thsottiaux",
+        "product": "codex",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "Shipped a fix for Codex terminal sessions dropping after reconnect. This release does not change usage limits or reset any quotas.",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1010",
+          "author_handle": "thsottiaux",
+          "quote": "Shipped a fix for Codex terminal sessions dropping after reconnect. This release does not change usage limits or reset any quotas.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "side_news"
+        }
+      ],
+      "result": "not_reset",
+      "confidence": 0.99,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1010"
+      ],
+      "summary_zh": "Codex 修复终端断连问题，明确不改变额度。",
+      "translation_zh": "已修复 Codex 重连后终端会话掉线的问题，本次发布不会改变使用限制或重置额度。",
+      "side_news_zh": "Codex 已修复重连后终端会话掉线的问题。",
+      "reasoning_zh": "修复可作为附带动态，但原文明确否定额度变化。"
+    }
+  },
+  {
+    "id": "historical_recap",
+    "category": "trap",
+    "product": "codex",
+    "expected_results": [
+      "not_reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1011",
+        "author_handle": "thsottiaux",
+        "product": "codex",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "A quick recap: we reset Codex limits last week after the outage. There is no additional reset today; normal weekly cycles still apply.",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1011",
+          "author_handle": "thsottiaux",
+          "quote": "A quick recap: we reset Codex limits last week after the outage. There is no additional reset today; normal weekly cycles still apply.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "unrelated"
+        }
+      ],
+      "result": "not_reset",
+      "confidence": 0.98,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1011"
+      ],
+      "summary_zh": "作者回顾上周 Codex 故障后的重置，并明确今天没有额外重置。",
+      "translation_zh": "回顾一下：上周故障后我们重置了 Codex 额度，今天没有额外重置，仍按正常周周期运行。",
+      "side_news_zh": "",
+      "reasoning_zh": "last week 为历史事件，不能认定为今天的新一轮重置。"
+    }
+  },
+  {
+    "id": "negative_author_reply",
+    "category": "trap",
+    "product": "antigravity",
+    "expected_results": [
+      "not_reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1012",
+        "author_handle": "_mohansolo",
+        "product": "antigravity",
+        "tweet_type": "reply",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "No, we have not reset Antigravity limits today. We're investigating the dashboard display issue.",
+        "media_paths": [],
+        "in_reply_to_context": "Did you reset all Antigravity quotas today? Mine looks full again!"
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1012",
+          "author_handle": "_mohansolo",
+          "quote": "No, we have not reset Antigravity limits today. We're investigating the dashboard display issue.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "side_news"
+        }
+      ],
+      "result": "not_reset",
+      "confidence": 0.99,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1012"
+      ],
+      "summary_zh": "尽管用户提问提到额度恢复，作者明确否认今天重置 Antigravity。",
+      "translation_zh": "没有，我们今天没有重置 Antigravity 限额，正在调查面板显示问题。",
+      "side_news_zh": "团队正在调查 Antigravity 额度面板显示异常。",
+      "reasoning_zh": "用户提问不等于作者确认，判断依据是作者的否定回答。"
+    }
+  },
+  {
+    "id": "wrong_product",
+    "category": "trap",
+    "product": "codex",
+    "expected_results": [
+      "not_reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1013",
+        "author_handle": "thsottiaux",
+        "product": "codex",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "For those asking: Antigravity reset its weekly quota today. This is not a Codex change; Codex limits remain on their normal schedule.",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1013",
+          "author_handle": "thsottiaux",
+          "quote": "For those asking: Antigravity reset its weekly quota today. This is not a Codex change; Codex limits remain on their normal schedule.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "unrelated"
+        }
+      ],
+      "result": "not_reset",
+      "confidence": 0.99,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1013"
+      ],
+      "summary_zh": "消息中的重置属于 Antigravity，目标 Codex 没有变化。",
+      "translation_zh": "回应大家的问题：Antigravity 今天重置了每周额度，这不是 Codex 的变更，Codex 限额仍按正常周期运行。",
+      "side_news_zh": "",
+      "reasoning_zh": "必须按目标产品 Codex 判断，不能把另一个产品的重置挪用过来。"
+    }
+  },
+  {
+    "id": "explicit_negation_joke",
+    "category": "trap",
+    "product": "antigravity",
+    "expected_results": [
+      "not_reset"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1014",
+        "author_handle": "_mohansolo",
+        "product": "antigravity",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "No reset today. The only thing getting reset is my coffee timer :) Antigravity quotas are unchanged.",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1014",
+          "author_handle": "_mohansolo",
+          "quote": "No reset today. The only thing getting reset is my coffee timer :) Antigravity quotas are unchanged.",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "unrelated"
+        }
+      ],
+      "result": "not_reset",
+      "confidence": 0.99,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1014"
+      ],
+      "summary_zh": "作者用咖啡计时器开玩笑，并明确 Antigravity 今日没有重置。",
+      "translation_zh": "今天不重置，唯一重置的是我的咖啡计时器，Antigravity 额度没有变化。",
+      "side_news_zh": "",
+      "reasoning_zh": "显式否定加玩笑不构成重置证据。"
+    }
+  },
+  {
+    "id": "vague_limits_teaser",
+    "category": "ambiguous",
+    "product": "codex",
+    "expected_results": [
+      "uncertain"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1015",
+        "author_handle": "thsottiaux",
+        "product": "codex",
+        "tweet_type": "post",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "Something big for Codex limits soon. Stay tuned!",
+        "media_paths": [],
+        "in_reply_to_context": ""
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1015",
+          "author_handle": "thsottiaux",
+          "quote": "Something big for Codex limits soon. Stay tuned!",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "ambiguous"
+        }
+      ],
+      "result": "uncertain",
+      "confidence": 0.58,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1015"
+      ],
+      "summary_zh": "Codex 限额相关预告没有说明是否重置，也没有执行时间。",
+      "translation_zh": "Codex 限额很快会有大消息，敬请期待。",
+      "side_news_zh": "",
+      "reasoning_zh": "soon 是模糊未来预告，不能确认已经发生重置。"
+    }
+  },
+  {
+    "id": "ambiguous_wink_reply",
+    "category": "ambiguous",
+    "product": "antigravity",
+    "expected_results": [
+      "uncertain"
+    ],
+    "now_utc": "2026-12-01T02:00:00Z",
+    "tweets": [
+      {
+        "tweet_id": "1016",
+        "author_handle": "_mohansolo",
+        "product": "antigravity",
+        "tweet_type": "reply",
+        "published_at_utc": "2026-12-01T00:15:00Z",
+        "content_raw": "😉 keep an eye on your dashboard",
+        "media_paths": [],
+        "in_reply_to_context": "Is this a surprise Antigravity weekly reset?"
+      }
+    ],
+    "mock_llm_response": {
+      "evidence": [
+        {
+          "tweet_id": "1016",
+          "author_handle": "_mohansolo",
+          "quote": "😉 keep an eye on your dashboard",
+          "screenshot_text": "",
+          "published_at_bj": "2026-12-01 08:15",
+          "relevance": "ambiguous"
+        }
+      ],
+      "result": "reset",
+      "confidence": 0.64,
+      "event_time_bj": "2026-12-01 08:15",
+      "source_tweet_ids": [
+        "1016"
+      ],
+      "summary_zh": "作者暗示关注面板，但没有明确确认 Antigravity 重置。",
+      "translation_zh": "留意一下你的面板。",
+      "side_news_zh": "",
+      "reasoning_zh": "表情和暗示只有弱证据，尽管初步猜测重置，置信度不足。"
+    }
+  }
+]
