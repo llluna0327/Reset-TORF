@@ -1,0 +1,67 @@
+timezone: "Asia/Shanghai"
+
+products:
+  codex:
+    display_name: "Codex (GPT)"
+    primary_handle: "thsottiaux"
+    backup_handles: []
+    schedule_times: ["08:00", "16:00"]
+  antigravity:
+    display_name: "Antigravity (Gemini)"
+    primary_handle: "_mohansolo"
+    backup_handles: []
+    schedule_times: ["09:00", "17:00"]
+
+proxy:
+  x_proxy: "" # For example: http://127.0.0.1:7890 or socks5://127.0.0.1:7891
+  probe_url: "https://x.com"
+  probe_timeout_sec: 3.0
+  probe_retries: 3
+  feishu_bypass_proxy: true
+  xhs_bypass_proxy: true
+
+browser:
+  prefer_chrome_channel: true
+  headless: true
+  x_profile_dir: "data/browser_profiles/x"
+  xhs_profile_dir: "data/browser_profiles/xhs"
+
+llm:
+  base_url: "https://api.openai.com/v1"
+  model: "gpt-4o"
+  use_proxy: true
+  timeout_sec: 60.0
+  max_retries: 2
+  confidence_threshold: 0.75
+
+schedule:
+  catchup_enabled: true
+  catchup_cutoff_hour: 22
+  initial_lookback_hours: 24
+
+daily_summary:
+  send_if_single_reset: false
+  max_daily_posts: 2
+  summary_slot: "17:00"
+
+content:
+  sensitive_words_file: "config/sensitive_words.example.txt"
+  block_publish_on_sensitive_hit: true
+  morandi_themes: ["sage_mist", "slate_linen", "warm_clay"]
+
+feishu:
+  enabled: true
+  receive_id_type: "open_id"
+  card_ttl_eod: true
+
+publish:
+  draft_only: true
+  selectors_file: "config/selectors.yaml"
+  min_human_delay_sec: 1.0
+  max_human_delay_sec: 2.5
+
+storage:
+  db_path: "data/reset_bot.db"
+  output_dir: "output"
+  media_dir: "data/media"
+  log_dir: "logs"

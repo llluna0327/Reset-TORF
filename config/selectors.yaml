@@ -1,0 +1,27 @@
+# Empty selectors are intentional placeholders. Verify against the live UI
+# before implementing automation; consumers must reject empty selectors.
+x:
+  login:
+    username_input: ""
+    password_input: ""
+    submit_button: ""
+    authenticated_marker: ""
+  timeline:
+    post: ""
+    post_text: ""
+    timestamp: ""
+    permalink: ""
+    media: ""
+xhs:
+  login:
+    qr_code: ""
+    authenticated_marker: ""
+  editor:
+    image_upload_input: ""
+    title_input: ""
+    body_input: ""
+    save_draft_button: ""
+    publish_button: ""
+  confirmation:
+    draft_saved: ""
+    publish_success: ""

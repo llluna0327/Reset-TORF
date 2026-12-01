@@ -1,0 +1,22 @@
+# Starter review vocabulary, not an authoritative platform policy list.
+# One term per line; blank lines and lines starting with # are comments.
+# Edit a local config/sensitive_words.txt and update the local YAML path as needed.
+加微信
+加微
+加V
+微信号
+VX
+私信我
+私信领取
+加群
+扫码进群
+进群领取
+关注领资料
+免费领取
+点击链接
+站外购买
+淘宝链接
+返现
+刷单
+稳赚不赔
+百分百有效
